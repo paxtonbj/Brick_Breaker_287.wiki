@@ -29,9 +29,8 @@ Objects are rendered using coordinate comparisons:
 * Blocks: Stored in a grid (doesn't change unless ball comes into contact)
 * Boarders: Hardcoded Boundary /// NOT DONE 
 
- Our game additionally uses blocks to create a start, loss, and win state:
+ Our game additionally uses blocks to create a win and loss state depending on the game state
 
-* Start Screen: "  /?? MAYBNE 
 * Lose Screen: Pattern creates "YOU LOSE"
 * Win Screen: Pattern creates "YOU WIN !"
 
