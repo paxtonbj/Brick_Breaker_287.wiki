@@ -127,3 +127,5 @@ This project succeeds in managing an array of constraints and while continuously
 VGA driver adapted from: 
 * Dr. Peter Jamieson: https://drpeterjamieson.com/ 🥇 
 
+AI Assistance: Portions of the explanation and report structure were refined with the help of ChatGPT (OpenAI), and Claude (Anthropic) used for writing clarity, organization and topic explanation. 
+
