@@ -63,6 +63,8 @@ The DE1-SOC board provides inputs to do control objects and modules.
 * the_ball.v: defines the ball along with its movement, handles the way the ball interacts with other game components. 
 * win.v: Displays win screen after the user breaks all blocks. 
 * lose.v: Displays lose screen if user loses (ball misses paddle).
+* seven_segment: Defines seven segment display on De1-SOC
+* score: Logic that adds score to the seven segment display when the ball collides with bricks. 
 
 ## Implementation Challenges 
 
