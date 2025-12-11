@@ -55,7 +55,7 @@ The DE1-SOC board provides inputs to do control objects and modules.
 
 ***
 
-# Module Explanation 
+## Module Explanation 
 * vga_driver.v: Driver from instructor Dr. Jamieson to display VGA output
 * game.v: connects all signals from modules and does some minor computing. 
 * blocks.v: module to define block shape, size and positions.
@@ -68,6 +68,7 @@ The DE1-SOC board provides inputs to do control objects and modules.
 * seven_segment: Defines seven segment display on De1-SOC
 * score: Logic that adds score to the seven segment display when the ball collides with bricks. 
 
+## Finished Game
 
 ***
 
@@ -97,7 +98,7 @@ We fixed this by drawing out the individual blocks to implement them into our mo
 
 ***
 
-## Future improvements to current design
+## Future Improvements To Current Design
 1. Different levels with more blocks or different pattern of blocks
 2. Powerups dependent on block collision 
 3. Animated start and end screens
