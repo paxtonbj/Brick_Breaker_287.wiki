@@ -102,6 +102,7 @@ We fixed this by drawing out the individual blocks to implement them into our mo
 1. Different levels with more blocks or different pattern of blocks
 2. Powerups dependent on block collision 
 3. Animated start and end screens
+4. Sound implementation / music
 
 
 ***
