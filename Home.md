@@ -4,15 +4,13 @@
 This project, developed for ECE 287, is a Verilog-based recreation of the classic Atari game Brick Breaker. The game logic and graphics control are implemented in Verilog, while real-time input handling and video output are driven by the DE1-SoC FPGA development board. The board's keys are used as inputs, and it's VGA output is used for simulation. 
 
 
-
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## **Background**
 The game renders a 640 × 480 VGA image, with (0,0) at the top left of the screen. The screen is continuously updated through VGA timing requirements:
-* moving objects such as the paddle and the block, run at a 60hz minimum refresh rate to smooth out motion.
+* Moving objects such as the paddle and the block, run at a 60hz minimum refresh rate to smooth out motion.
 * Horizontal sync and vertical sync are controlled by the vga_driver module.
-* objects are contained by coordinates x and y (top left corner of box) as well as width and height.
-* 
+* Objects are contained by coordinates x and y (top left corner of box) as well as width and height.
 
 
 ### As the VGA controller scans each pixel, it determines:
