@@ -88,3 +88,13 @@ We fixed this by drawing out the individual blocks to implement them into our mo
 ![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4030.jpeg)
 
 
+***
+
+## Future improvements to current design
+1. Different levels with more blocks or different pattern of blocks
+2. Powerups dependent on block collision 
+3. Animated start and end screens
+
+
+***
+
