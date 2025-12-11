@@ -78,6 +78,9 @@ The DE1-SOC board provides inputs to do control objects and modules.
 ![A detailed snippet of our tick logic in the "paddle" module](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(2).png)
 * This snippet is the tick logic for the paddle (120 Hz)
 
+![A detailed snippet of our collision paddle logic, this took 2 weeks to implement](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(3).png)
+* This snippet shows are paddle collision, most collision for the overall game follows this same logic. 
+
 ## Implementation Challenges 
 
 ### Error when ball hits wall(s)
@@ -85,7 +88,7 @@ Our first big problem was having the ball collide with the right and left wall, 
 To fix this we had to continuously rework our collision and ball module to make sure it was checking and more importantly receiving the parameters. 
 [It can be seen here](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/2DF8D275-F202-4841-B1B1-B2A3FCBAF188.mp4)
 
-The video shows the ball going through the bottom (which is correct) but then loops back and goes through the right wall, then the left wall.
+The video shows the ball going through the bottom (which is correct) but then loops back and goes through the right wall, then the left wall. Funny enough, this bug took 2 weeks to fix. 
 
 ### Error hitting the sides of the blocks
 In those cases when the ball hits the side of the blocks, it would go through it and delete more blocks instead of reflecting
@@ -96,11 +99,11 @@ The video shows the blocks working correctly until it hits the sides and shows o
 
 ### Win and Loss state errors
 We ran into problems creating the correct patterns for our loss and win states (shown below)
-![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4029.jpeg)
+![A heavily distorted "You Lose" pattern](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4029.jpeg)
 
 We fixed this by drawing out the individual blocks to implement them into our module (shown below)
 
-![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4030.jpeg)
+![A detailed picture of the "You Lose" blocks drawn](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4030.jpeg)
 
 
 ***
