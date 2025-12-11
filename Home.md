@@ -147,3 +147,6 @@ VGA driver adapted from:
 
 AI Assistance: Portions of the explanation and report structure were refined with the help of ChatGPT (OpenAI), and Claude (Anthropic) used for writing clarity, organization and topic explanation. 
 
+Wiki design inspired by:
+* Danish Malik: https://github.com/malik21112/Gaussian-Blur/wiki#problem-description
+
