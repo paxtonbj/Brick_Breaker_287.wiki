@@ -53,13 +53,16 @@ The DE1-SOC board provides inputs to do different states:
 ***
 
 
-## Module Explination 
+## Module Explanation 
 * vga_driver: Driver from instructor Dr. Jamieson to display VGA output
-* game: Overall instantiation file to ////
-* blocks: 
-* collison
-* life:
-* pad
+* game: Overall instantiation file to compile all components. 
+* blocks: module to define blocks.
+* collision: Defines parameters of walls, paddle, and blocks for collision. It also handles the logic for collision (advanced reflection).
+* life: Life module to define alive and nonalive states for blocks. 
+* paddle: defines paddle pixels along with its movement. 
+* the_ball: defines the ball along with its movement, handles the way the ball acts with other game components. 
+* win: Displays win screen after the user breaks all blocks. 
+* lose: Displays lose screen if user loses (ball misses paddle).
 
 ## Implementation Challenges 
 
