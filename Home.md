@@ -27,12 +27,12 @@ Objects are rendered using coordinate comparisons:
 * Paddle: X movement controlled by user (Keys 1 and 0 on DE1)
 * Ball: Moves using Vx/Vy direction vectors
 * Blocks: Stored in a grid (doesn't change unless ball comes into contact)
-* Boarders: Hardcoded Boundary /// NOT DONE 
+* Boarders: Hardcoded Boundary, will reflect when ball collides 
 
- Our game additionally uses blocks to create a win and loss state depending on the game state
+Our game additionally uses blocks to create a win and loss state depending on the game state
 
 * Lose Screen: Pattern creates "YOU LOSE"
-* Win Screen: Pattern creates "YOU WIN !"
+* Win Screen: Pattern creates "YOU WIN"
 
 ### Input Handling 
 
