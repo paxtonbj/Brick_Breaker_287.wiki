@@ -68,7 +68,7 @@ The DE1-SOC board provides inputs to do control objects and modules.
 * score: Logic that adds score to the seven segment display when the ball collides with bricks. 
 
 ## Finished Game 
-
+[text](https://youtu.be/Zgeo0siJMsc)
 ***
 ## Detailed Implementation 
 * This snippet is the tick logic for the ball (90 Hz)
