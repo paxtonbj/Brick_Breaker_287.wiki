@@ -15,8 +15,6 @@ The game renders a 640 × 480 VGA image, with (0,0) at the top left of the scree
 * 
 
 
-paddle = 90 
-ball = 120 
 ### As the VGA controller scans each pixel, it determines:
 * Whether the pixel lies inside the bounds of paddle (paddle_x + paddle_width and paddle_y + paddle_height)
 * Whether it matches the ball’s current coordinates (ball_x and ball_y)
@@ -45,15 +43,18 @@ The DE1-SOC board provides inputs to do control objects and modules.
 * Key[0]: Moves paddle right
 * Key[1]: Moves paddle left
 * SW[0]: Reset/ on and off.
+* SW[1]: Makes ball movement twice as fast (hard mode).
 
 ### Movement Mechanics
 * Paddle movement: Checks 120 times per second (120hz) using a tick count to smooth movement
-* Ball movement: Uses a faster tick count (90Hz) to make the ball faster
+* Ball movement: Uses a faster tick count (90Hz) to make the ball faster. 
 
 ***
+### Style Additions
+* Color by column: Uses hex codes in block module to give each column of boxes an each individual color.
+* Paddle Color: Uses hex code to give the paddle a grey tint.
 
-
-## Module Explanation 
+# Module Explanation 
 * vga_driver.v: Driver from instructor Dr. Jamieson to display VGA output
 * game.v: connects all signals from modules and does some minor computing. 
 * blocks.v: module to define block shape, size and positions.
@@ -65,6 +66,7 @@ The DE1-SOC board provides inputs to do control objects and modules.
 * lose.v: Displays lose screen if user loses (ball misses paddle).
 * seven_segment: Defines seven segment display on De1-SOC
 * score: Logic that adds score to the seven segment display when the ball collides with bricks. 
+
 
 ## Implementation Challenges 
 
