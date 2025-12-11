@@ -51,9 +51,17 @@ The DE1-SOC board provides inputs to do different states:
 
 
 ## Implementation Challenges 
+
+### Error when ball hits wall(s)
+Our first big problem was having the ball collide with the right and left wall, it would simply go through and loop back. 
+To fix this we had to continuously rework our collision and ball module to make sure it was checking and more importantly receiving the parameters. 
+[It can be seen here](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/2DF8D275-F202-4841-B1B1-B2A3FCBAF188.mp4)
+The video shows the ball going through the bottom (which is correct) but then loops back and goes through the right wall, then the left wall.
+
 ### Error hitting the sides of the blocks
 In those cases when the ball hits the side of the blocks, it would go through it and delete more blocks instead of reflecting
 To fix this, we had to rework the detection and ball module so it could register the side.
 [You can see this happen here](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/2E6A4C2D-8718-40BD-A392-48E76010FEBE.mp4)
+The video shows the blocks working correctly until it hits the sides and shows our error. 
 
 
