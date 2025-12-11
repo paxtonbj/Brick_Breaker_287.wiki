@@ -19,7 +19,7 @@ paddle = 90
 ball = 120 
 ### As the VGA controller scans each pixel, it determines:
 * Whether the pixel lies inside the bounds of paddle (paddle_x + paddle_width and paddle_y + paddle_height)
-* Whether it matches the ball’s current coordinates
+* Whether it matches the ball’s current coordinates (ball_x and ball_y)
 * Whether it belongs to a brick
 * Or if it should be part of the background 
 
@@ -28,8 +28,8 @@ This real-time evaluation enables the entire game to be drawn using pure combina
 ## **Game Object Rendering**
 
 Objects are rendered using coordinate comparisons:
-* Paddle: X movement controlled by user
-* Ball: Moves using Vx/Vy direction registers
+* Paddle: X movement controlled by user (Keys 1 and 0 on DE1)
+* Ball: Moves using Vx/Vy direction vectors
 * Blocks: Stored in a grid (doesn't change unless ball comes into contact)
 * Boarders: Hardcoded Boundary /// NOT DONE 
 
@@ -37,32 +37,32 @@ Our game additionally uses blocks to create a start, loss, and win state:
 
 * Start Screen: "  /?? MAYBNE 
 * Lose Screen: Pattern creates "YOU LOSE"
-* Win Screen: Pattern creates "YOU WIN"
+* Win Screen: Pattern creates "YOU WIN !"
 
 ### Input Handling 
 
-The DE1-SOC board provides inputs to do different states:
+The DE1-SOC board provides inputs to do control objects and modules. 
 * Key[0]: Moves paddle right
 * Key[1]: Moves paddle left
-* SW[0]: Reset 
+* SW[0]: Reset/ on and off.
 
 ### Movement Mechanics
-* Paddle movement: Checks 60 times per second using a tick count to smooth movement
-* Ball movement: Uses a similar tick count to smooth out movement 
+* Paddle movement: Checks 120 times per second (120hz) using a tick count to smooth movement
+* Ball movement: Uses a faster tick count (90Hz) to make the ball faster
 
 ***
 
 
 ## Module Explanation 
-* vga_driver: Driver from instructor Dr. Jamieson to display VGA output
-* game: Overall instantiation file to compile all components. 
-* blocks: module to define blocks.
-* collision: Defines parameters of walls, paddle, and blocks for collision. It also handles the logic for collision (advanced reflection).
-* life: Life module to define alive and nonalive states for blocks. 
-* paddle: defines paddle pixels along with its movement. 
-* the_ball: defines the ball along with its movement, handles the way the ball acts with other game components. 
-* win: Displays win screen after the user breaks all blocks. 
-* lose: Displays lose screen if user loses (ball misses paddle).
+* vga_driver.v: Driver from instructor Dr. Jamieson to display VGA output
+* game.v: connects all signals from modules and does some minor computing. 
+* blocks.v: module to define block shape, size and positions.
+* collision.v: Defines parameters of walls, paddle, and blocks for collision. It also handles the logic for collision (advanced reflection).
+* life.v: Life module to define alive and nonalive states for blocks. 
+* paddle.v: defines paddle size and shape, along with its movement. 
+* the_ball.v: defines the ball along with its movement, handles the way the ball interacts with other game components. 
+* win.v: Displays win screen after the user breaks all blocks. 
+* lose.v: Displays lose screen if user loses (ball misses paddle).
 
 ## Implementation Challenges 
 
