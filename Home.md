@@ -97,7 +97,7 @@ We fixed this by drawing out the individual blocks to implement them into our mo
 
 
 ***
-##Conclusion
+##Conclusion##
 This project successfully demonstrates game functionality on a FGPA, implementing several vital game functions. 
 Key functions: 
 *Collison detection
@@ -109,6 +109,8 @@ Key functions:
 *Win/Lose conditions 
 
 This project succeeds in managing an array of constraints and while continuously displaying smooth movement. This shows the diversity the FPGA platform has and how can excel at a multitude of problems and tasks. The documents shown in this report can be valuable information for anyone wanting to implement a more advanced version or anything similar on a FGPA board.
+
+***
 
 ## Future Improvements To Current Design
 1. Different levels with more blocks or different pattern of blocks
