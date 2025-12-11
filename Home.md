@@ -122,7 +122,7 @@ Key functions:
 * Collison detection.
 * Object reflection.
 * Score registration.
-* Animated movement.
+* Animated movement (that can be changed by user).
 * VGA sync and Timing.
 * User input.
 * Win/Lose conditions. 
