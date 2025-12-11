@@ -29,7 +29,7 @@ Objects are rendered using coordinate comparisons:
 * Blocks: Stored in a grid (doesn't change unless ball comes into contact)
 * Boarders: Hardcoded Boundary /// NOT DONE 
 
-### Our game additionally uses blocks to create a start, loss, and win state:
+ Our game additionally uses blocks to create a start, loss, and win state:
 
 * Start Screen: "  /?? MAYBNE 
 * Lose Screen: Pattern creates "YOU LOSE"
@@ -47,11 +47,13 @@ The DE1-SOC board provides inputs to do control objects and modules.
 * Paddle movement: Checks 120 times per second (120hz) using a tick count to smooth movement
 * Ball movement: Uses a faster tick count (90Hz) to make the ball faster. 
 
-***
 
 ### Style Additions
 * Color by column: Uses hex codes in block module to give each column of boxes an each individual color.
 * Paddle Color: Uses hex code to give the paddle a grey tint.
+
+
+***
 
 # Module Explanation 
 * vga_driver.v: Driver from instructor Dr. Jamieson to display VGA output
@@ -66,6 +68,8 @@ The DE1-SOC board provides inputs to do control objects and modules.
 * seven_segment: Defines seven segment display on De1-SOC
 * score: Logic that adds score to the seven segment display when the ball collides with bricks. 
 
+
+***
 
 ## Implementation Challenges 
 
