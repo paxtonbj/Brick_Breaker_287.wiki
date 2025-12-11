@@ -68,7 +68,7 @@ The DE1-SOC board provides inputs to do control objects and modules.
 * seven_segment: Defines seven segment display on De1-SOC
 * score: Logic that adds score to the seven segment display when the ball collides with bricks. 
 
-## Finished Game
+## Finished Game 
 
 ***
 ## Detailed Implementation 
