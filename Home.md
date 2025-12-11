@@ -39,7 +39,7 @@ Our game additionally uses blocks to create a win and loss state depending on th
 The DE1-SOC board provides inputs to do control objects and modules. 
 * Key[0]: Moves paddle right
 * Key[1]: Moves paddle left
-* SW[0]: Reset/ on and off.
+* SW[0]: Reset / on and off.
 * SW[1]: Makes ball movement twice as fast (hard mode).
 
 ### Movement Mechanics
