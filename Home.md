@@ -178,3 +178,5 @@ AI Assistance: Portions of the explanation and report structure were refined wit
 Wiki design inspired by:
 * Danish Malik: https://github.com/malik21112/Gaussian-Blur/wiki#problem-description
 
+Seven segment display module created when doing lab work.
+
