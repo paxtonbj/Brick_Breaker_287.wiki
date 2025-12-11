@@ -106,3 +106,8 @@ We fixed this by drawing out the individual blocks to implement them into our mo
 
 ***
 
+## Citations and References:
+
+VGA driver adapted from: 
+* Dr. Peter Jamieson: https://drpeterjamieson.com/ 🥇 
+
