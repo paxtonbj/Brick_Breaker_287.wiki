@@ -51,6 +51,9 @@ The DE1-SOC board provides inputs to do different states:
 
 
 ## Implementation Challenges 
-[text](url)
+### Error hitting the sides of the blocks
+In those cases when the ball hits the side of the blocks, it would go through it and delete more blocks instead of reflecting
+To fix this, we had to rework the detection and ball module so it could register the side.
+[You can see this happen here](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/2E6A4C2D-8718-40BD-A392-48E76010FEBE.mp4)
 
 
