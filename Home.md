@@ -8,17 +8,17 @@ This project, developed for ECE 287, is a Verilog-based recreation of the classi
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## **Background**
-The game renders a 640 × 480 VGA image, updated continuously through strict VGA timing requirements:
-* 25 MHz pixel clock (derived from the DE1-SoC 50 MHz clock)
-* Horizontal sync, vertical sync, and active video windows
-* Pixel-by-pixel drawing logic
-* One full frame generated every 1/60th of a second (60 Hz) // CHANGE 
+The game renders a 640 × 480 VGA image, with (0,0) at the top left of the screen. The screen is continuously updated through VGA timing requirements:
+* moving objects such as the paddle and the block, run at a 60hz minimum refresh rate to smooth out motion.
+* Horizontal sync and vertical sync are controlled by the vga_driver module.
+* objects are contained by coordinates x and y (top left corner of box) as well as width and height.
+* 
 
 
 paddle = 90 
 ball = 120 
 ### As the VGA controller scans each pixel, it determines:
-* Whether the pixel lies inside the paddle
+* Whether the pixel lies inside the bounds of paddle (paddle_x + paddle_width and paddle_y + paddle_height)
 * Whether it matches the ball’s current coordinates
 * Whether it belongs to a brick
 * Or if it should be part of the background 
