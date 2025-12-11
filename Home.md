@@ -47,9 +47,11 @@ The DE1-SOC board provides inputs to do control objects and modules.
 * Ball movement: Uses a faster tick count (90Hz) to make the ball faster. 
 
 
-### Style Additions
+### Style and Gameplay Additions
 * Color by column: Uses hex codes in block module to give each column of boxes an each individual color.
 * Paddle Color: Uses hex code to give the paddle a grey tint.
+* Paddle aiming: Allows user to aim the ball depending on which side it hits
+* Score: Tracks the score of the user on the seven segment display
 
 
 ***
