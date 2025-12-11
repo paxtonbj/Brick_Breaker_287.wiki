@@ -73,24 +73,39 @@ The DE1-SOC board provides inputs to do control objects and modules.
 The final play state of the Game is shown below
 ![A picture showing our play state, 5 columns of blocks, a paddle, and a ball](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4035.jpeg)
 
+* The Win screen can be seen below 
+![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_1853.jpeg)
+
+* The lose screen can be seen below
+![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4044%20(1).jpeg)
+
+* A picture of the score being utilized can be shown below 
+![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4039%20(1).jpeg)
+
 Additionally, a video of the project is uploaded
 [Project Demo](https://youtu.be/Zgeo0siJMsc)
+
+## Win Screen 
+
 
 
 
 ***
 ## Detailed Implementation 
 * This snippet is the tick logic for the ball (90 Hz)
+
 ![A detailed snippet of our tick logic in the "the_ball" module](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image.png)
 
 * This snippet is the tick logic for the paddle (120 Hz)
+
 ![A detailed snippet of our tick logic in the "paddle" module](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(2).png)
 
-
 * This snippet shows are paddle collision, most collision for the overall game follows this same logic. 
+
 ![A detailed snippet of our collision paddle logic, this took 2 weeks to implement](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(3).png)
 
 * This snippet shows the logic for aiming the ball depending on which side it hits 
+
 ![A detailed snippet showing complex logic for aiming. ](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(5).png)
 
 * This snippet shows the score logic to add 10 to the seven segment display upon collision.
@@ -108,6 +123,7 @@ The video shows the ball going through the bottom (which is correct) but then lo
 ### Error hitting the sides of the blocks
 In those cases when the ball hits the side of the blocks, it would go through it and delete more blocks instead of reflecting
 To fix this, we had to rework the detection and ball module so it could register the side.
+
 [You can see this happen here](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/2E6A4C2D-8718-40BD-A392-48E76010FEBE.mp4)
 
 The video shows the blocks working correctly until it hits the sides and shows our error. 
@@ -115,6 +131,7 @@ The video shows the blocks working correctly until it hits the sides and shows o
 ### Win and Loss state errors
 We ran into problems creating the correct patterns for our loss and win states (shown below)
 ![A heavily distorted "You Lose" pattern](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4029.jpeg)
+
 
 We fixed this by drawing out the individual blocks to implement them into our module (shown below)
 
