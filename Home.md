@@ -7,15 +7,46 @@ This project, developed for ECE 287, is a Verilog-based recreation of the classi
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
-### **Background**
-The Brick Breaker game runs on a 640×480 VGA display, refreshed continuously by the FPGA. Each frame is generated pixel-by-pixel using strict VGA timing requirements, including:
-* Horizontal sync, vertical sync, and active video intervals
-* A 25 MHz pixel clock (derived from the DE1-SoC’s 50 MHz clock)
-* Continuous scanning from the top-left to bottom-right corner of the screen
+## **Background**
+The game renders a 640 × 480 VGA image, updated continuously through strict VGA timing requirements:
+* 25 MHz pixel clock (derived from the DE1-SoC 50 MHz clock)
+* Horizontal sync, vertical sync, and active video windows
+* Pixel-by-pixel drawing logic
+* One full frame generated every 1/60th of a second (60 Hz) // CHANGE 
 
-The VGA controller determines the exact color of every pixel based on the current game state—ball position, paddle movement, brick locations, and collision events.
+
+paddle = 90 
+ball = 120 
+### As the VGA controller scans each pixel, it determines:
+* Whether the pixel lies inside the paddle
+* Whether it matches the ball’s current coordinates
+* Whether it belongs to a brick
+* Or if it should be part of the background 
+
+This real-time evaluation enables the entire game to be drawn using pure combinational and sequential logic—no frame images or sprites are stored.
+
+## **Game Object Rendering**
+
+Objects are rendered using coordinate comparisons:
+* Paddle: X movement controlled by user
+* Ball: Moves using Vx/Vy direction registers
+* Blocks: Stored in a grid (doesn't change unless ball comes into contact)
+* Boarders: Hardcoded Boundary /// NOT DONE 
+
+Our game additionally uses blocks to create a start, loss, and win state:
+
+* Start Screen: "  /?? MAYBNE 
+* Lose Screen: Pattern creates "YOU LOSE"
+* Win Screen: Pattern creates "YOU WIN"
+
+### Input Handling 
+
+The DE1-SOC board provides inputs to do different states:
+* Key[0]: Moves paddle right
+* Key[1]: Moves paddle left
+* SW[0]: Reset 
 
 
-### **Game Rendering Approach**
 
-The VGA system draws shapes for gameplay
+
+
