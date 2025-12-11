@@ -67,8 +67,15 @@ The DE1-SOC board provides inputs to do control objects and modules.
 * seven_segment: Defines seven segment display on De1-SOC
 * score: Logic that adds score to the seven segment display when the ball collides with bricks. 
 
-## Finished Game 
-[text](https://youtu.be/Zgeo0siJMsc)
+# Finished Game 
+The final play state of the Game is shown below
+![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4035.jpeg)
+
+Additionally, a video of the project is below 
+[Project Demo](https://youtu.be/Zgeo0siJMsc)
+
+
+
 ***
 ## Detailed Implementation 
 * This snippet is the tick logic for the ball (90 Hz)
