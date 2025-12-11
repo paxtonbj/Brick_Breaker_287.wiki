@@ -99,6 +99,7 @@ We ran into problems creating the correct patterns for our loss and win states (
 ![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4029.jpeg)
 
 We fixed this by drawing out the individual blocks to implement them into our module (shown below)
+
 ![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4030.jpeg)
 
 
