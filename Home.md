@@ -86,8 +86,15 @@ Additionally, a video of the project is uploaded
 * This snippet is the tick logic for the paddle (120 Hz)
 ![A detailed snippet of our tick logic in the "paddle" module](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(2).png)
 
+
 * This snippet shows are paddle collision, most collision for the overall game follows this same logic. 
 ![A detailed snippet of our collision paddle logic, this took 2 weeks to implement](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(3).png)
+
+* This snippet shows the logic for aiming the ball depending on which side it hits 
+![A detailed snippet showing complex logic for aiming. ](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(5).png)
+
+* This snippet shows the score logic to add 10 to the seven segment display upon collision.
+![A detailed snippet shows an array of if statements used to determine the score](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(4).png)
 
 ## Implementation Challenges 
 
