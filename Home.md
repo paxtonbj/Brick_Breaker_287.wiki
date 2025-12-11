@@ -99,6 +99,7 @@ We fixed this by drawing out the individual blocks to implement them into our mo
 ***
 ###  Conclusion
 This project successfully demonstrates game functionality on a FGPA, implementing several vital game functions. 
+
 Key functions: 
 * Collison detection.
 * Object reflection.
