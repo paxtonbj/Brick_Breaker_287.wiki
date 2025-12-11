@@ -72,14 +72,14 @@ The DE1-SOC board provides inputs to do control objects and modules.
 
 ***
 ## Detailed Implementation 
-![A detailed snippet of our tick logic in the "the_ball" module](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image.png)
 * This snippet is the tick logic for the ball (90 Hz)
+![A detailed snippet of our tick logic in the "the_ball" module](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image.png)
 
-![A detailed snippet of our tick logic in the "paddle" module](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(2).png)
 * This snippet is the tick logic for the paddle (120 Hz)
+![A detailed snippet of our tick logic in the "paddle" module](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(2).png)
 
-![A detailed snippet of our collision paddle logic, this took 2 weeks to implement](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(3).png)
 * This snippet shows are paddle collision, most collision for the overall game follows this same logic. 
+![A detailed snippet of our collision paddle logic, this took 2 weeks to implement](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/image%20(3).png)
 
 ## Implementation Challenges 
 
