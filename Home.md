@@ -64,4 +64,11 @@ To fix this, we had to rework the detection and ball module so it could register
 [You can see this happen here](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/2E6A4C2D-8718-40BD-A392-48E76010FEBE.mp4)
 The video shows the blocks working correctly until it hits the sides and shows our error. 
 
+### Win and Loss state errors
+We ran into problems creating the correct patterns for our loss and win states (shown below)
+![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4029.jpeg)
+
+We fixed this by drawing out the individual blocks to implement them into our module (shown below)
+![alt](https://github.com/paxtonbj/Brick_Breaker_287/blob/main/IMG_4030.jpeg)
+
 
