@@ -156,7 +156,6 @@ Overall time spent: 65-70 hours
 
 This project succeeds in managing an array of constraints and while continuously displaying smooth movement. This shows the diversity the FPGA platform has and how can excel at a multitude of problems and tasks. The documents shown in this report can be valuable information for anyone wanting to implement a more advanced version or anything similar on a FGPA board.
 
-Thank you for reading!
 ***
 
 ## Future Improvements To Current Design
