@@ -85,7 +85,7 @@ The final play state of the Game is shown below
 Additionally, a video of the project is uploaded
 [Project Demo](https://youtu.be/Zgeo0siJMsc)
 
-## Win Screen 
+
 
 
 
